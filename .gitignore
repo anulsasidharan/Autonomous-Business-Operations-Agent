@@ -52,7 +52,6 @@ htmlcov/
 *.db-shm
 *.sqlite
 *.sqlite3
-data/documents/
 logs/
 *.log
 
