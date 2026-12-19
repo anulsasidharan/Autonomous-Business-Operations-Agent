@@ -20,10 +20,14 @@ services:
         required: false
     environment:
       DEMO_MODE: ${DEMO_MODE:-true}
+      # SQLite in the backend_data volume by default; set DATABASE_URL=postgresql+asyncpg://... in .env for Supabase.
       DATABASE_URL: ${DATABASE_URL:-sqlite+aiosqlite:////app/data/operations.db}
       REDIS_URL: redis://redis:6379/0
-      VECTOR_STORE: qdrant
-      QDRANT_URL: http://qdrant:6333
+      # Defaults to the local qdrant container. To use Qdrant Cloud from Docker, set in .env:
+      #   DOCKER_QDRANT_URL=https://<cluster>.cloud.qdrant.io   (plus QDRANT_API_KEY)
+      # Separate names because QDRANT_URL in .env usually points at localhost for non-Docker runs.
+      VECTOR_STORE: ${DOCKER_VECTOR_STORE:-qdrant}
+      QDRANT_URL: ${DOCKER_QDRANT_URL:-http://qdrant:6333}
       CORS_ORIGINS: http://localhost:3002
       LLM_PROVIDER: ${LLM_PROVIDER:-fake}
       LLM_MODEL: ${LLM_MODEL:-}
