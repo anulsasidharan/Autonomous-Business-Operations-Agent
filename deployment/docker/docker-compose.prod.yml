@@ -1,0 +1,39 @@
+# Production-style compose: prebuilt images from a registry, no source mounts, external Supabase.
+#   IMAGE_REGISTRY=123456789.dkr.ecr.us-east-1.amazonaws.com/clouddesk IMAGE_TAG=abc123 \
+#   docker compose -f deployment/docker/docker-compose.prod.yml up -d
+services:
+  backend:
+    image: ${IMAGE_REGISTRY}/backend:${IMAGE_TAG:-latest}
+    env_file: [../../.env]
+    environment:
+      DEMO_MODE: ${DEMO_MODE:-false}
+      REDIS_URL: redis://redis:6379/0
+      VECTOR_STORE: qdrant
+      QDRANT_URL: http://qdrant:6333
+    ports: ["8002:8002"]
+    depends_on: [redis, qdrant]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8002/health/ready"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+  frontend:
+    image: ${IMAGE_REGISTRY}/frontend:${IMAGE_TAG:-latest}
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8002}
+    ports: ["3002:3002"]
+    depends_on: [backend]
+    restart: unless-stopped
+  redis:
+    image: redis:7-alpine
+    volumes: [redis_data:/data]
+    restart: unless-stopped
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    volumes: [qdrant_data:/qdrant/storage]
+    restart: unless-stopped
+volumes:
+  redis_data:
+  qdrant_data:

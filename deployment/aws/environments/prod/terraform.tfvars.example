@@ -1,0 +1,44 @@
+# Autonomous Business Operations Agent (Project 3) - AWS / prod
+# Copy to terraform.tfvars (git-ignored) and fill in the values.
+#   cp environments/prod/terraform.tfvars.example environments/prod/terraform.tfvars
+#   terraform plan -var-file=environments/prod/terraform.tfvars
+
+project_name = "bizops"
+environment  = "prod"
+aws_region = "us-east-1"
+
+# ---- sizing / topology (prod) ----
+enable_nat_gateway      = true
+use_fargate_spot        = false
+deploy_qdrant_container = false
+backend_cpu             = 1024
+backend_memory          = 2048
+frontend_cpu            = 512
+frontend_memory         = 1024
+desired_count           = 2
+# domain_name      = "support.example.com"
+# hosted_zone_name = "example.com"
+
+# ---- application ----
+demo_mode          = false
+llm_provider       = "openai"
+llm_model          = "gpt-4o"
+embedding_provider = "openai"
+vector_store       = "qdrant"
+qdrant_url         = "https://YOUR-CLUSTER.cloud.qdrant.io"
+enable_redis       = true
+langchain_tracing  = true
+alert_email        = "ops@example.com"
+
+# ---- image tag (CI passes the git SHA) ----
+image_tag = "latest"
+
+# ---- secrets: prefer TF_VAR_<name> environment variables or CI secrets over
+#      writing them here. Never commit terraform.tfvars. ----
+# jwt_secret = "..."   # JWT_SECRET
+# llm_api_key = "..."   # LLM_API_KEY
+# database_url = "..."   # DATABASE_URL
+# supabase_service_role_key = "..."   # SUPABASE_SERVICE_ROLE_KEY
+# supabase_jwt_secret = "..."   # SUPABASE_JWT_SECRET
+# langchain_api_key = "..."   # LANGCHAIN_API_KEY
+# qdrant_api_key = "..."   # QDRANT_API_KEY

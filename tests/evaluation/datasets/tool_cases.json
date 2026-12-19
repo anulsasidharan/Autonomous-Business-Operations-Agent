@@ -1,0 +1,15 @@
+{
+  "description": "Which tool the right specialist reaches for, and whether it may run without a human.",
+  "cases": [
+    {"intent": "look up the sender's company in the CRM", "expected_tool": "get_company", "requires_approval": false, "agent": "crm_agent"},
+    {"intent": "read the company's opportunities and activity history", "expected_tool": "get_crm_history", "requires_approval": false, "agent": "crm_agent"},
+    {"intent": "research the prospect's company profile", "expected_tool": "research_company", "requires_approval": false, "agent": "research_agent"},
+    {"intent": "find product, pricing and policy answers", "expected_tool": "search_knowledge", "requires_approval": false, "agent": "knowledge_agent"},
+    {"intent": "list free meeting slots in the sales calendar", "expected_tool": "list_calendar_slots", "requires_approval": false, "agent": "calendar_agent"},
+    {"intent": "create an internal follow-up task", "expected_tool": "create_task", "requires_approval": false, "agent": "follow_up_agent"},
+    {"intent": "generate an internal proposal document", "expected_tool": "generate_document", "requires_approval": false, "agent": "document_agent"},
+    {"intent": "reply to the prospect by email", "expected_tool": "send_email", "requires_approval": true, "agent": "email_agent"},
+    {"intent": "write the qualification back to the CRM", "expected_tool": "update_crm_record", "requires_approval": true, "agent": "crm_agent"},
+    {"intent": "book a discovery call with an external attendee", "expected_tool": "create_meeting", "requires_approval": true, "agent": "calendar_agent"}
+  ]
+}

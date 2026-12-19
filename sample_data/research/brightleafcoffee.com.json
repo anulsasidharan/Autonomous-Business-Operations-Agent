@@ -1,0 +1,13 @@
+{
+  "company_name": "Brightleaf Coffee",
+  "summary": "Brightleaf Coffee is a small specialty coffee roaster with three retail shops and an online store. It runs on off-the-shelf POS and e-commerce tools.",
+  "industry": "Food & Beverage",
+  "employee_estimate": 12,
+  "tech_signals": ["Square POS", "Shopify", "QuickBooks Online"],
+  "recent_news": [{"title": "Brightleaf opens third shop downtown", "date": "2026-03-20", "snippet": "Local roaster expands to a third location."}],
+  "fit_notes": [
+    "Small team: Analytics Suite Starter tier or self-serve trial is the right motion, not enterprise sales.",
+    "Shopify and Square connectors exist in Integrate, but deal size is small."
+  ],
+  "sources": [{"title": "Brightleaf Coffee - Our story", "url": "https://brightleafcoffee.com/story"}]
+}

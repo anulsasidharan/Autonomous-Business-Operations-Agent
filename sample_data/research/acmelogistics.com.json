@@ -1,0 +1,20 @@
+{
+  "company_name": "Acme Logistics",
+  "summary": "Acme Logistics is a mid-size North American freight and last-mile logistics provider operating 14 regional hubs. It has grown ~30% year over year and is modernising its dispatch and finance systems.",
+  "industry": "Logistics & Transportation",
+  "employee_estimate": 850,
+  "tech_signals": ["SAP S/4HANA (ERP)", "Salesforce Sales Cloud", "Snowflake data warehouse", "Job postings for BI analysts and integration engineers"],
+  "recent_news": [
+    {"title": "Acme Logistics opens two new distribution hubs in Texas", "date": "2026-07-14", "snippet": "Expansion adds 120 dispatch staff and a new finance shared-service centre."},
+    {"title": "Acme selects Snowflake for enterprise data platform", "date": "2026-05-02", "snippet": "The move consolidates ERP and telematics data for analytics."}
+  ],
+  "fit_notes": [
+    "Strong fit for Analytics Suite: needs dashboards over ERP + telematics data for 350 users.",
+    "Integrate connectors for SAP and Salesforce match their stack exactly.",
+    "Budget approved this quarter and year-end rollout target -> fast-moving enterprise deal."
+  ],
+  "sources": [
+    {"title": "Acme Logistics - About us", "url": "https://acmelogistics.com/about"},
+    {"title": "Press release: new Texas hubs", "url": "https://acmelogistics.com/news/texas-hubs"}
+  ]
+}

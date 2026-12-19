@@ -1,0 +1,10 @@
+{
+  "company_name": "Pioneer Health",
+  "summary": "Pioneer Health is a regional non-profit hospital network with 6 hospitals and 40 clinics. It is replacing its legacy HL7 interface engine as part of an EHR modernisation programme.",
+  "industry": "Healthcare",
+  "employee_estimate": 9000,
+  "tech_signals": ["Epic EHR", "Legacy HL7 interface engine (end of life)", "HIPAA compliance programme", "Existing Meridian Managed Services customer"],
+  "recent_news": [{"title": "Pioneer Health announces EHR modernisation programme", "date": "2026-05-30", "snippet": "Three-year programme includes integration platform replacement."}],
+  "fit_notes": ["Existing customer - expansion into Integrate for ~60 HL7 interfaces.", "HIPAA documentation and a technical call with integration engineers requested."],
+  "sources": [{"title": "Pioneer Health - Newsroom", "url": "https://pioneerhealth.org/news"}]
+}

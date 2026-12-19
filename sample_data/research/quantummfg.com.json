@@ -1,0 +1,10 @@
+{
+  "company_name": "Quantum Manufacturing",
+  "summary": "Quantum Manufacturing is a precision components manufacturer with two plants in Ohio supplying the aerospace and medical-device sectors.",
+  "industry": "Manufacturing",
+  "employee_estimate": 180,
+  "tech_signals": ["Epicor ERP", "Rockwell Automation PLCs", "Hiring: Industrial data engineer"],
+  "recent_news": [{"title": "Quantum Manufacturing wins aerospace supplier award", "date": "2026-02-15", "snippet": "Recognised for on-time delivery and quality."}],
+  "fit_notes": ["OEE / shop-floor dashboards are a core Analytics Suite use case.", "CFO involvement indicates budget authority present."],
+  "sources": [{"title": "Quantum Manufacturing - News", "url": "https://quantummfg.com/news"}]
+}

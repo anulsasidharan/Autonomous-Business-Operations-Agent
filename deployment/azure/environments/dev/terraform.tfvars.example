@@ -1,0 +1,35 @@
+# Autonomous Business Operations Agent (Project 3) - AZURE / dev
+# Copy to terraform.tfvars (git-ignored) and fill in the values.
+#   cp environments/dev/terraform.tfvars.example environments/dev/terraform.tfvars
+#   terraform plan -var-file=environments/dev/terraform.tfvars
+
+project_name = "bizops"
+environment  = "dev"
+location = "eastus"
+
+# ---- sizing / topology (dev) ----
+enable_vnet_integration = false
+enable_app_gateway      = false
+min_replicas            = 0
+max_replicas            = 1
+
+# ---- application ----
+demo_mode          = true
+llm_provider       = "fake" # switch to openai/anthropic/... and set llm_api_key
+embedding_provider = "fake"
+vector_store       = "memory"
+enable_redis       = false
+langchain_tracing  = false
+
+# ---- image tag (CI passes the git SHA) ----
+image_tag = "latest"
+
+# ---- secrets: prefer TF_VAR_<name> environment variables or CI secrets over
+#      writing them here. Never commit terraform.tfvars. ----
+# jwt_secret = "..."   # JWT_SECRET
+# llm_api_key = "..."   # LLM_API_KEY
+# database_url = "..."   # DATABASE_URL
+# supabase_service_role_key = "..."   # SUPABASE_SERVICE_ROLE_KEY
+# supabase_jwt_secret = "..."   # SUPABASE_JWT_SECRET
+# langchain_api_key = "..."   # LANGCHAIN_API_KEY
+# qdrant_api_key = "..."   # QDRANT_API_KEY

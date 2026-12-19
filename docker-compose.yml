@@ -1,0 +1,108 @@
+# Meridian Operations Agent - local stack
+#   docker compose up --build
+#   frontend  http://localhost:3002     backend  http://localhost:8002/docs
+#   qdrant    http://localhost:6333/dashboard
+#
+# TEACHING POINT: four containers = the same four services we deploy to every cloud
+# (frontend, backend, redis, qdrant). Supabase stays a managed external service.
+
+# Host ports are overridable so the three projects (and any other stack you have running)
+# can be up at the same time:  REDIS_PORT=6390 docker compose up
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: meridian-backend:local
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DEMO_MODE: ${DEMO_MODE:-true}
+      DATABASE_URL: ${DATABASE_URL:-sqlite+aiosqlite:////app/data/operations.db}
+      REDIS_URL: redis://redis:6379/0
+      VECTOR_STORE: qdrant
+      QDRANT_URL: http://qdrant:6333
+      CORS_ORIGINS: http://localhost:3002
+      LLM_PROVIDER: ${LLM_PROVIDER:-fake}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-fake}
+      EMBEDDING_DIMENSIONS: ${EMBEDDING_DIMENSIONS:-384}
+      CRM_MODE: mock
+      EMAIL_MODE: mock
+      CALENDAR_MODE: mock
+    ports:
+      - "${BACKEND_PORT:-8002}:8002"
+    volumes:
+      - backend_data:/app/data
+    depends_on:
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8002/health/ready"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8002}
+        NEXT_PUBLIC_DEMO_MODE: "true"
+    image: meridian-frontend:local
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://localhost:8002}
+      NEXT_PUBLIC_DEMO_MODE: "true"
+      PORT: "3002"
+    ports:
+      - "${FRONTEND_PORT:-3002}:3002"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3002/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "60", "1", "--loglevel", "warning"]
+    ports:
+      - "${REDIS_PORT:-6381}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "${QDRANT_PORT:-6337}:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  backend_data:
+  redis_data:
+  qdrant_data:

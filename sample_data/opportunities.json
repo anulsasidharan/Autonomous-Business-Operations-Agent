@@ -1,0 +1,8 @@
+[
+  {"id": "0b000000-0000-4000-8000-000000000001", "company_id": "c0000000-0000-4000-8000-000000000006", "lead_id": "1d000000-0000-4000-8000-000000000003", "name": "Orion Freight - Analytics global rollout", "stage": "proposal", "amount": 240000.0, "close_date": "+45d", "owner": "sales-team"},
+  {"id": "0b000000-0000-4000-8000-000000000002", "company_id": "c0000000-0000-4000-8000-000000000008", "lead_id": "1d000000-0000-4000-8000-000000000004", "name": "Verdant Energy - Integrate pilot", "stage": "discovery", "amount": 48000.0, "close_date": "+60d", "owner": "sales-team"},
+  {"id": "0b000000-0000-4000-8000-000000000003", "company_id": "c0000000-0000-4000-8000-000000000010", "lead_id": "1d000000-0000-4000-8000-000000000005", "name": "Quantum Manufacturing - shop-floor analytics", "stage": "negotiation", "amount": 72000.0, "close_date": "+20d", "owner": "sales-team"},
+  {"id": "0b000000-0000-4000-8000-000000000004", "company_id": "c0000000-0000-4000-8000-000000000003", "lead_id": null, "name": "Northwind Retail - Managed Services renewal", "stage": "closed_won", "amount": 96000.0, "close_date": "-30d", "owner": "account-mgmt"},
+  {"id": "0b000000-0000-4000-8000-000000000005", "company_id": "c0000000-0000-4000-8000-000000000007", "lead_id": null, "name": "Summit Financial - Analytics expansion (finance)", "stage": "closed_won", "amount": 180000.0, "close_date": "-90d", "owner": "account-mgmt"},
+  {"id": "0b000000-0000-4000-8000-000000000006", "company_id": "c0000000-0000-4000-8000-000000000005", "lead_id": null, "name": "Helix Biotech - Integrate for LIMS", "stage": "closed_lost", "amount": 40000.0, "close_date": "-120d", "owner": "sales-team"}
+]

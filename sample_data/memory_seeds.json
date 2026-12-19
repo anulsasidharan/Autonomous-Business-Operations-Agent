@@ -1,0 +1,10 @@
+[
+  {"scope": "long_term", "company_id": "c0000000-0000-4000-8000-000000000003", "content": "Northwind Retail prefers quarterly business reviews and email over phone calls. Primary technical contact: Sofia Lindqvist (Head of Data).", "metadata": {"source": "account_management"}},
+  {"scope": "long_term", "company_id": "c0000000-0000-4000-8000-000000000007", "content": "Summit Financial requires all vendors to complete a security questionnaire annually; procurement lead is Omar Haddad.", "metadata": {"source": "procurement"}},
+  {"scope": "long_term", "company_id": "c0000000-0000-4000-8000-000000000006", "content": "Orion Freight needs APAC data residency and a Q4 go-live; referred by Summit Financial.", "metadata": {"source": "discovery_call"}},
+  {"scope": "long_term", "company_id": "c0000000-0000-4000-8000-000000000010", "content": "Quantum Manufacturing CFO wants annual billing with a 3-year price lock (discount cap 12%).", "metadata": {"source": "meeting_note"}},
+  {"scope": "episodic", "company_id": "c0000000-0000-4000-8000-000000000006", "content": "Sent proposal v1 to Orion Freight (Analytics Suite Enterprise, 500 seats). Outcome: positive; questions on data residency and SOC 2 followed.", "metadata": {"outcome": "positive"}},
+  {"scope": "episodic", "company_id": "c0000000-0000-4000-8000-000000000005", "content": "Helix Biotech evaluated Integrate for LIMS and chose an in-house build. Analytics Suite remains active (120 users).", "metadata": {"outcome": "lost"}},
+  {"scope": "episodic", "company_id": "c0000000-0000-4000-8000-000000000008", "content": "Verdant Energy web inquiry answered with connector list; discovery call agreed a 2-site pilot pending ISO 27001 review.", "metadata": {"outcome": "in_progress"}},
+  {"scope": "long_term", "company_id": null, "content": "Organisational: Meridian's standard discount authority is 12% for sales reps; anything above needs VP Sales approval.", "metadata": {"source": "policy"}}
+]

@@ -1,0 +1,10 @@
+{
+  "company_name": "Verdant Energy",
+  "summary": "Verdant Energy operates onshore wind and solar assets across Germany and the Nordics and is building a central data platform for asset performance analytics.",
+  "industry": "Energy & Utilities",
+  "employee_estimate": 640,
+  "tech_signals": ["OSIsoft PI / SCADA historians", "Azure Data Lake", "Power BI", "ISO 27001 certified"],
+  "recent_news": [{"title": "Verdant Energy acquires 3 wind farms in Sweden", "date": "2026-04-08", "snippet": "Portfolio grows to 1.2 GW."}],
+  "fit_notes": ["Integrate fits the SCADA -> data lake pipeline use case.", "Security review (ISO 27001) required before pilot."],
+  "sources": [{"title": "Verdant Energy - Investors", "url": "https://verdantenergy.com/investors"}]
+}

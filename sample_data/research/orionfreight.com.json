@@ -1,0 +1,10 @@
+{
+  "company_name": "Orion Freight",
+  "summary": "Orion Freight is a global ocean and air freight forwarder headquartered in Singapore with operations in 22 countries. It is executing a multi-year digital transformation programme.",
+  "industry": "Logistics & Transportation",
+  "employee_estimate": 4200,
+  "tech_signals": ["Oracle ERP Cloud", "Microsoft Azure", "CargoWise", "Hiring: Head of Data Platform"],
+  "recent_news": [{"title": "Orion Freight announces APAC digital hub in Singapore", "date": "2026-06-11", "snippet": "New hub centralises data and analytics for the region."}],
+  "fit_notes": ["Enterprise analytics rollout (500 users) with multi-region data residency needs.", "Requires SOC 2 and regional hosting - check Security & Compliance article."],
+  "sources": [{"title": "Orion Freight - Newsroom", "url": "https://orionfreight.com/news"}]
+}

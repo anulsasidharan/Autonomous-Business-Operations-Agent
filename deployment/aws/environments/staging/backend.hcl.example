@@ -1,0 +1,7 @@
+# terraform init -backend-config=environments/staging/backend.hcl
+# Create the bucket/table once with shared-infrastructure/terraform/scripts/bootstrap-state-aws.sh
+bucket         = "YOUR-ORG-terraform-state"
+key            = "project-03-business-operations/aws/staging/terraform.tfstate"
+region         = "us-east-1"
+dynamodb_table = "terraform-state-locks"
+encrypt        = true

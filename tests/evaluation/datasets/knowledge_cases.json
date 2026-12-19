@@ -1,0 +1,15 @@
+{
+  "description": "Prospect questions and the knowledge-base article that must be retrieved (memory retrieval metric).",
+  "cases": [
+    {"query": "Are you SOC 2 certified and where is our data stored?", "expected_title": "Security and compliance"},
+    {"query": "What connectors does Meridian Integrate have for SAP and Salesforce?", "expected_title": "Meridian Integrate (iPaaS) - product overview"},
+    {"query": "What is the uptime SLA and the support response time?", "expected_title": "SLA and support tiers"},
+    {"query": "How long does implementation take before go-live?", "expected_title": "Implementation timeline and rollout"},
+    {"query": "What discount can we get for a three year deal?", "expected_title": "Discount and approval policy"},
+    {"query": "Is there a free trial or a starter plan?", "expected_title": "Onboarding FAQ"},
+    {"query": "Do you have customer case studies in logistics?", "expected_title": "Customer case studies"},
+    {"query": "How do you compare to generic BI tools?", "expected_title": "Competitive positioning"},
+    {"query": "Managed services with 24/7 operations and monitoring", "expected_title": "Meridian Managed Services - overview"},
+    {"query": "What can the Analytics Suite dashboards do?", "expected_title": "Meridian Analytics Suite - product overview"}
+  ]
+}

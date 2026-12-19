@@ -1,0 +1,17 @@
+[
+  {"id": "p0000000-0000-4000-8000-000000000001", "company_id": "c0000000-0000-4000-8000-000000000001", "name": "Priya Nair", "email": "priya.nair@acmelogistics.com", "title": "VP Operations", "phone": "+1-555-0101", "crm_id": "CRM-P-0001"},
+  {"id": "p0000000-0000-4000-8000-000000000002", "company_id": "c0000000-0000-4000-8000-000000000001", "name": "Tom Reyes", "email": "tom.reyes@acmelogistics.com", "title": "IT Manager", "phone": null, "crm_id": "CRM-P-0002"},
+  {"id": "p0000000-0000-4000-8000-000000000003", "company_id": "c0000000-0000-4000-8000-000000000002", "name": "Dan Okafor", "email": "dan@brightleafcoffee.com", "title": "Owner", "phone": null, "crm_id": "CRM-P-0003"},
+  {"id": "p0000000-0000-4000-8000-000000000004", "company_id": "c0000000-0000-4000-8000-000000000003", "name": "Northwind IT", "email": "it-admin@northwindretail.com", "title": "IT Administrator", "phone": null, "crm_id": "CRM-P-0004"},
+  {"id": "p0000000-0000-4000-8000-000000000005", "company_id": "c0000000-0000-4000-8000-000000000003", "name": "Sofia Lindqvist", "email": "sofia.lindqvist@northwindretail.com", "title": "Head of Data", "phone": "+46-8-555-0105", "crm_id": "CRM-P-0005"},
+  {"id": "p0000000-0000-4000-8000-000000000006", "company_id": "c0000000-0000-4000-8000-000000000004", "name": "Maya Chen", "email": "alliances@datastreamly.io", "title": "Head of Alliances", "phone": null, "crm_id": "CRM-P-0006"},
+  {"id": "p0000000-0000-4000-8000-000000000007", "company_id": "c0000000-0000-4000-8000-000000000005", "name": "Dr. Amara Osei", "email": "amara.osei@helixbio.com", "title": "Director of Informatics", "phone": null, "crm_id": "CRM-P-0007"},
+  {"id": "p0000000-0000-4000-8000-000000000008", "company_id": "c0000000-0000-4000-8000-000000000006", "name": "Kenji Watanabe", "email": "k.watanabe@orionfreight.com", "title": "CIO", "phone": null, "crm_id": "CRM-P-0008"},
+  {"id": "p0000000-0000-4000-8000-000000000009", "company_id": "c0000000-0000-4000-8000-000000000007", "name": "Rachel Goldberg", "email": "rachel.goldberg@summitfin.com", "title": "SVP Technology", "phone": null, "crm_id": "CRM-P-0009"},
+  {"id": "p0000000-0000-4000-8000-000000000010", "company_id": "c0000000-0000-4000-8000-000000000008", "name": "Lukas Meyer", "email": "lukas.meyer@verdantenergy.com", "title": "Digital Transformation Lead", "phone": null, "crm_id": "CRM-P-0010"},
+  {"id": "p0000000-0000-4000-8000-000000000011", "company_id": "c0000000-0000-4000-8000-000000000009", "name": "Grace Kim", "email": "grace.kim@pioneerhealth.org", "title": "CTO", "phone": null, "crm_id": "CRM-P-0011"},
+  {"id": "p0000000-0000-4000-8000-000000000012", "company_id": "c0000000-0000-4000-8000-000000000010", "name": "Marco Bianchi", "email": "marco.bianchi@quantummfg.com", "title": "Plant Manager", "phone": null, "crm_id": "CRM-P-0012"},
+  {"id": "p0000000-0000-4000-8000-000000000013", "company_id": "c0000000-0000-4000-8000-000000000010", "name": "Elena Petrova", "email": "elena.petrova@quantummfg.com", "title": "CFO", "phone": null, "crm_id": "CRM-P-0013"},
+  {"id": "p0000000-0000-4000-8000-000000000014", "company_id": "c0000000-0000-4000-8000-000000000007", "name": "Omar Haddad", "email": "omar.haddad@summitfin.com", "title": "Procurement Lead", "phone": null, "crm_id": "CRM-P-0014"},
+  {"id": "p0000000-0000-4000-8000-000000000015", "company_id": "c0000000-0000-4000-8000-000000000005", "name": "Ben Carter", "email": "ben.carter@helixbio.com", "title": "Lab Systems Admin", "phone": null, "crm_id": "CRM-P-0015"}
+]

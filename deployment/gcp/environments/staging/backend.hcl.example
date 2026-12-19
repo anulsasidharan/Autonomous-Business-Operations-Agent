@@ -1,0 +1,4 @@
+# terraform init -backend-config=environments/staging/backend.hcl
+# Create the bucket once with shared-infrastructure/terraform/scripts/bootstrap-state-gcp.sh
+bucket = "your-org-terraform-state"
+prefix = "project-03-business-operations/gcp/staging"

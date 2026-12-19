@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bizops-backend
+  namespace: bizops
+spec:
+  selector:
+    app: bizops-backend
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: bizops-frontend
+  namespace: bizops
+spec:
+  selector:
+    app: bizops-frontend
+  ports:
+    - name: http
+      port: 3000
+      targetPort: http

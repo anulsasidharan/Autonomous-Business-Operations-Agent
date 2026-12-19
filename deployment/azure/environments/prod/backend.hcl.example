@@ -1,0 +1,7 @@
+# terraform init -backend-config=environments/prod/backend.hcl
+# Create the storage account once with shared-infrastructure/terraform/scripts/bootstrap-state-azure.sh
+resource_group_name  = "terraform-state-rg"
+storage_account_name = "yourorgtfstate"
+container_name       = "tfstate"
+key                  = "project-03-business-operations/azure/prod/terraform.tfstate"
+use_azuread_auth     = true
