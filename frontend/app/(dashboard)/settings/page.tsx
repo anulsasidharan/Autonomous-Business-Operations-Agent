@@ -10,6 +10,17 @@ function ModeBadge({ value }: { value: string }) {
   return <Badge tone={mock ? "warning" : "success"}>{mock ? "Mock adapter" : value}</Badge>;
 }
 
+// /health/ready returns `detail` as a string for most checks but as an object for "llm".
+// Rendering an object directly crashes React (minified error #31), so always reduce it to text.
+function formatDetail(detail: HealthCheck["detail"]): string {
+  if (detail == null) return "";
+  if (typeof detail === "string") return detail;
+  if (typeof detail.llm_provider === "string") {
+    return [detail.llm_provider, detail.llm_model].filter((v) => typeof v === "string" && v).join(" / ");
+  }
+  return JSON.stringify(detail);
+}
+
 export default function SettingsPage() {
   const settings = useAsync(() => api.settings.get());
   const mcp = useAsync<{ tools: McpTool[] } | null>(() =>
@@ -105,7 +116,9 @@ export default function SettingsPage() {
                 <li key={name} className="flex items-center justify-between border-b border-slate-100 py-2 text-sm">
                   <span className="capitalize text-slate-700">{name.replace(/_/g, " ")}</span>
                   <span className="flex items-center gap-2">
-                    {check.detail && <span className="max-w-[240px] truncate text-xs text-slate-400">{check.detail}</span>}
+                    {check.detail && (
+                      <span className="max-w-[240px] truncate text-xs text-slate-400">{formatDetail(check.detail)}</span>
+                    )}
                     <Badge tone={check.status === "ok" ? "success" : "danger"}>{check.status}</Badge>
                   </span>
                 </li>

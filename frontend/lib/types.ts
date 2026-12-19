@@ -18,7 +18,8 @@ export interface Paginated<T> {
 
 export interface HealthCheck {
   status: "ok" | "error";
-  detail?: string;
+  // Usually a short string, but some checks (e.g. "llm") return a structured object.
+  detail?: string | Record<string, unknown>;
 }
 
 export interface ReadyResponse {
